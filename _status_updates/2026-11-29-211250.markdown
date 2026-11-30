@@ -4,6 +4,9 @@ date: 2026-11-29 21:12:50 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b0cdba455274
+  - https://social.lol/@aaronaiken/117702968802473233
 ---
 Nothing fancy. 
 
