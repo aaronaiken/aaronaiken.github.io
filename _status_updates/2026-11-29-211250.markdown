@@ -1,0 +1,20 @@
+---
+title: Status
+date: 2026-11-29 21:12:50 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Nothing fancy. 
+
+Volcano Circuit
+
+- Distance: 3.9 mi
+- Time: 15:53
+- Avg speed: 14.6 mph
+- Climb: 92 ft
+- Avg power: 90 W
+- Avg HR: 115 bpm
+- Max HR: 133 bpm
+
+#ride
