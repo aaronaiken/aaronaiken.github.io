@@ -4,6 +4,8 @@ date: 2026-11-30 19:00:46 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117708111993917690
 ---
 Tonight: making a thing.
 
