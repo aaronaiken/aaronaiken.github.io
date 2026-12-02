@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-02 14:00:38 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Need to wrap this up today. 
+
+[![Cluttered artist's workbench with scattered stickers, wooden blocks, scissors, paintbrushes, leather case, and containers of paint or adhesive.](https://media.cloudbase.day/stream/3/2026/12/20261202-140038-f25074.webp)](https://media.cloudbase.day/stream/3/2026/12/20261202-140038-f25074.webp)
