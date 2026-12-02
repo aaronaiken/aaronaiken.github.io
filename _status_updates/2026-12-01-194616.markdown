@@ -4,6 +4,8 @@ date: 2026-12-01 19:46:16 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117713953318522450
 ---
 Need to give this some more time tonight. 
 
