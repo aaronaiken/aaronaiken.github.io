@@ -47,7 +47,8 @@ tools:
       A slow daily walk through the apostle Paul's letters, in his own voice — a
       passage each morning, plus a place to write to him and receive a real letter
       back. ESV-clean readings, illustrated voyage maps, generated on Claude. Flask
-      + SQLite on Fly.
+      + SQLite on Fly. New for Advent: a free letter on peace and hope, with
+      discussion questions for small groups, at lettersfrompaul.day/advent.
     tags: [Flask, Claude, Resend, "Fly.io"]
 
   - name: Endpaper
