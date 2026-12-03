@@ -4,6 +4,8 @@ date: 2026-12-02 22:34:59 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117720279188667649
 ---
 Caught in the act, and finished!
 
