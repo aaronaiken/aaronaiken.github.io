@@ -4,5 +4,8 @@ date: 2026-12-07 12:27:34 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b16ec8996041
+  - https://social.lol/@aaronaiken/117746201960384806
 ---
 Making a fun thing today, hope to have it out there later...time will tell. 
