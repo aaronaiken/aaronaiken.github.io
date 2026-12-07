@@ -4,6 +4,8 @@ date: 2026-12-07 17:51:56 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117747477405333968
 ---
 For weather nerds, aviation folks, I put together a fun little site to get weather reports from your airport. Great for students too as they learn the lingo. [https://readback.day](https://readback.day)
 
