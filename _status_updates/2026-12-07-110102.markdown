@@ -4,6 +4,8 @@ date: 2026-12-07 11:01:02 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117745861846401989
 ---
 Crazy weather out there today.
 
