@@ -1,0 +1,8 @@
+---
+title: Status
+date: 2026-12-07 12:27:34 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Making a fun thing today, hope to have it out there later...time will tell. 
