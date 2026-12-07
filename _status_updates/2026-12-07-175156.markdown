@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-07 17:51:56 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+For weather nerds, aviation folks, I put together a fun little site to get weather reports from your airport. Great for students too as they learn the lingo. [https://readback.day](https://readback.day)
+
+[![Readback app interface with a search bar for airport codes, instructions for weather report formats, and a suggestion to start with KMDT Harrisburg.](https://media.cloudbase.day/stream/3/2026/12/20261207-175156-a462f1.webp)](https://media.cloudbase.day/stream/3/2026/12/20261207-175156-a462f1.webp)
