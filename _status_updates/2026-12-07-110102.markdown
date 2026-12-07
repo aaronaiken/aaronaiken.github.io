@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-07 11:01:02 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Crazy weather out there today.
+
+[![White text box containing aviation METAR weather data on a blue background.](https://media.cloudbase.day/stream/3/2026/12/20261207-110102-cf5228.webp)](https://media.cloudbase.day/stream/3/2026/12/20261207-110102-cf5228.webp)
