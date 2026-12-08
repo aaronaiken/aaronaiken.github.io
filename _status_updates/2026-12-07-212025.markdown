@@ -1,0 +1,21 @@
+---
+title: Status
+date: 2026-12-07 21:20:25 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Felt good!
+
+Zwift Academy Road: Workout 1 | Aerobic Conditioning
+
+- Distance: 12.5 mi
+- Time: 55:23
+- Avg speed: 13.6 mph
+- Climb: 627 ft
+- Avg power: 109 W
+- Avg HR: 124 bpm
+- Max HR: 141 bpm
+- Listening to while riding: [LEX | Hip Hop, R&B, Classics](https://youtu.be/M_g0CdrNjBg) (Noise Complaints)
+
+#ride
