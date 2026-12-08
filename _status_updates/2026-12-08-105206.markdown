@@ -4,5 +4,8 @@ date: 2026-12-08 10:52:06 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1827a9edafb
+  - https://social.lol/@aaronaiken/117751488874480411
 ---
 Today I’m feeling a bit of a win, where automation I’ve been working on for my day job is finally to the point where it is just running without needing tweaked…feels lighter in my mind, like I’ve won back some time!
