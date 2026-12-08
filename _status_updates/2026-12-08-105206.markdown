@@ -1,0 +1,8 @@
+---
+title: Status
+date: 2026-12-08 10:52:06 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Today I’m feeling a bit of a win, where automation I’ve been working on for my day job is finally to the point where it is just running without needing tweaked…feels lighter in my mind, like I’ve won back some time!
