@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-08 16:52:49 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+I am quite pleased with how this design turned out. Sometimes it is the quick ones that seem to land best. [https://readback.day/KMDT](https://readback.day/KMDT)
+
+[![Weather report app showing KMDT Harrisburg airport conditions with wind direction dial, temperature 46°F, and clear skies below 12,000 feet.](https://media.cloudbase.day/stream/3/2026/12/20261208-165249-c9b644.webp)](https://media.cloudbase.day/stream/3/2026/12/20261208-165249-c9b644.webp)
