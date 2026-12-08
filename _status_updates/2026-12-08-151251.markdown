@@ -4,5 +4,8 @@ date: 2026-12-08 15:12:51 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1864c5d93fd
+  - https://social.lol/@aaronaiken/117752514116782803
 ---
 hit that 3pm wall.
