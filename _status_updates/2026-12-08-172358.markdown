@@ -4,5 +4,8 @@ date: 2026-12-08 17:23:58 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b188380dc50d
+  - https://social.lol/@aaronaiken/117753029699236054
 ---
 Time to ride!
