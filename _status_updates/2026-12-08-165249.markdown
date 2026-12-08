@@ -4,6 +4,8 @@ date: 2026-12-08 16:52:49 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117752907348234196
 ---
 I am quite pleased with how this design turned out. Sometimes it is the quick ones that seem to land best. [https://readback.day/KMDT](https://readback.day/KMDT)
 
