@@ -1,0 +1,8 @@
+---
+title: Status
+date: 2026-12-09 10:50:39 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Laptop work today at the kitchen table, not strapped to my desk with my lovely BenQ monitor. Multiple screens are super nice and efficient for me, but want to be in some sunlight this morning. My office is on the north side of the house, so zero sun all day this time of year.
