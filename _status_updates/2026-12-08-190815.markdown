@@ -4,6 +4,9 @@ date: 2026-12-08 19:08:15 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b189bf21ab99
+  - https://social.lol/@aaronaiken/117753439764346399
 ---
 Easy one for endurance building. 
 
