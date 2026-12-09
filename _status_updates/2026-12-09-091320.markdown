@@ -4,5 +4,8 @@ date: 2026-12-09 09:13:20 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b196202a14a1
+  - https://social.lol/@aaronaiken/117756762733915612
 ---
 Craving peace, calm, silence, _Shabbat_. The lack of that cycle in our life, in our culture, is beginning to take its toll. Or I guess more accurately it _has_ been taking its toll...something needs to change...
