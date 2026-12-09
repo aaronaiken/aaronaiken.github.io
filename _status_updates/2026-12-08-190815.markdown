@@ -1,0 +1,20 @@
+---
+title: Status
+date: 2026-12-08 19:08:15 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Easy one for endurance building. 
+
+Tick Tock in Watopia
+
+- Distance: 16.6 mi
+- Time: 1:00:37
+- Avg speed: 16.4 mph
+- Climb: 226 ft
+- Avg power: 101 W
+- Avg HR: 116 bpm
+- Max HR: 128 bpm
+
+#ride
