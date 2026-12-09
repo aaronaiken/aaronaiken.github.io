@@ -4,6 +4,8 @@ date: 2026-12-08 22:31:13 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117754237962601584
 ---
 Scarf I knitted for Lindsay a few years ago. 
 
