@@ -4,6 +4,8 @@ date: 2026-12-10 09:52:24 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117762578762129938
 ---
 Coffee and quiet before the day took over. 
 
