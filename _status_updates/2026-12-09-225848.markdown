@@ -4,6 +4,8 @@ date: 2026-12-09 22:58:48 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117760008760656273
 ---
 Comfort. [Winter in focus](https://challenges.micro.blog/2026/12/08/winter-in-focus-let-the.html).
 
