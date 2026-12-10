@@ -4,6 +4,9 @@ date: 2026-12-09 20:57:26 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1a070876ce9
+  - https://social.lol/@aaronaiken/117759531382936488
 ---
 Zwiftmas Day 9: Lutece Express in Paris
 
