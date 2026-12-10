@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-09 21:54:14 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Mozzie worked through two [Shipwright Academy](https://shipwrightacademy.com) lessons this evening. I am hopeful that by the end of the process he will be proud of what he can make and have some life tools that will serve him in his future. 
+
+[![A child types on a laptop displaying code and a blue desktop background, sitting at a wooden desk with a colorful toy nearby.](https://media.cloudbase.day/stream/3/2026/12/20261209-215414-392f43.webp)](https://media.cloudbase.day/stream/3/2026/12/20261209-215414-392f43.webp)
