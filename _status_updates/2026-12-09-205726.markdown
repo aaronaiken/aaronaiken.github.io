@@ -1,0 +1,18 @@
+---
+title: Status
+date: 2026-12-09 20:57:26 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Zwiftmas Day 9: Lutece Express in Paris
+
+- Distance: 7.13 mi
+- Time: 24:55
+- Avg speed: 17.2 mph
+- Climb: 223 ft
+- Avg power: 129 W
+- Avg HR: 135 bpm
+- Max HR: 158 bpm
+
+#ride
