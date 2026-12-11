@@ -4,5 +4,8 @@ date: 2026-12-11 10:14:44 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1c13662f685
+  - https://social.lol/@aaronaiken/117768328758790025
 ---
 Try desperately to not allow the grumpy to settle in...need a break!
