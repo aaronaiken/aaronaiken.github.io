@@ -4,6 +4,8 @@ date: 2026-12-11 13:24:40 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117769075831729679
 ---
 Out and about coffee. 
 
