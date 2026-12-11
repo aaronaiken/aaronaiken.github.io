@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-11 13:24:40 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Out and about coffee. 
+
+[![Coffee cup in car's center console cup holder next to gear shift with lid below.](https://media.cloudbase.day/stream/3/2026/12/20261211-132440-ee699f.webp)](https://media.cloudbase.day/stream/3/2026/12/20261211-132440-ee699f.webp)
