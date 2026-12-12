@@ -4,6 +4,8 @@ date: 2026-12-12 18:44:57 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117775998116711638
 ---
 Got to do some hearty work today. Slowly giving our hall bathroom a makeover. Always a new tool to acquire for some portion of a project. Threshold piece was nailed in, not anymore :-)
 
