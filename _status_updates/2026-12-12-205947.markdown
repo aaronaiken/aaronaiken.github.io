@@ -4,6 +4,8 @@ date: 2026-12-12 20:59:47 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117776527687376702
 ---
 Espresso martini for her, black Manhattan for me. Cheers!
 
