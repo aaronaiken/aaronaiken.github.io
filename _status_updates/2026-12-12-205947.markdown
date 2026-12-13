@@ -1,0 +1,10 @@
+---
+title: Status
+date: 2026-12-12 20:59:47 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Espresso martini for her, black Manhattan for me. Cheers!
+
+[![A creamy tan cocktail in a martini glass with two coffee beans on top, next to a rocks glass filled with dark liquor on a table against a blue wall.](https://media.cloudbase.day/stream/3/2026/12/20261212-205947-cb5d0d.webp)](https://media.cloudbase.day/stream/3/2026/12/20261212-205947-cb5d0d.webp)
