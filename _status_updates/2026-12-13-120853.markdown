@@ -4,5 +4,8 @@ date: 2026-12-13 12:08:53 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1ed1276893e
+  - https://social.lol/@aaronaiken/117780102260614190
 ---
 Super slow morning getting out. Skipped church, slow coffee, slowly getting ready. Today is our annual trip out to the [Bethlehem Steel Stacks for the Christmas market](https://www.artsquest.org/christkindlmarkt/). 
