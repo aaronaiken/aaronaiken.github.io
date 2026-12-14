@@ -4,5 +4,8 @@ date: 2026-12-13 23:11:13 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b1f6c635bb11
+  - https://social.lol/@aaronaiken/117782706676154953
 ---
 Hopeful that when I wake up tomorrow morning I’ll see a Packers victory🤞🏈🧀
