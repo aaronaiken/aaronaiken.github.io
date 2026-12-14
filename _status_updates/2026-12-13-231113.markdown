@@ -1,0 +1,8 @@
+---
+title: Status
+date: 2026-12-13 23:11:13 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Hopeful that when I wake up tomorrow morning I’ll see a Packers victory🤞🏈🧀
