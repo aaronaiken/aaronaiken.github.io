@@ -4,5 +4,8 @@ date: 2026-12-14 10:36:10 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b200cedd1647
+  - https://social.lol/@aaronaiken/117785400089173914
 ---
 Feeling very fractured in my mind this morning, too many things going on this week. The weekend was nice and I think is making this Monday feel more challenging than it actually is. The weekend actually *felt* like a break!
