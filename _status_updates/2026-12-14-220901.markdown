@@ -7,6 +7,6 @@ source: cloudbase
 syndication:
   - https://social.lol/@aaronaiken/117788124513474834
 ---
-Insane day, but I did manage to [make an update(https://cloudbase.day/notes/aaron/readback/1.1) to [Readback](https://readback.day).
+Insane day, but I did manage to [make an update](https://cloudbase.day/notes/aaron/readback/1.1) to [Readback](https://readback.day).
 
 [![Readback app interface with airport code search bar, globe showing London and Harrisburg stations, and weather report options on purple background.](https://media.cloudbase.day/stream/3/2026/12/20261214-220901-370a01.webp)](https://media.cloudbase.day/stream/3/2026/12/20261214-220901-370a01.webp)
