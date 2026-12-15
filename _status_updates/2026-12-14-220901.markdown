@@ -4,6 +4,8 @@ date: 2026-12-14 22:09:01 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117788124513474834
 ---
 Insane day, but I did manage to [make an update(https://cloudbase.day/notes/aaron/readback/1.1) to [Readback](https://readback.day).
 
