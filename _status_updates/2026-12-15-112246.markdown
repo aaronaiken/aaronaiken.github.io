@@ -1,0 +1,15 @@
+---
+title: Status
+date: 2026-12-15 11:22:46 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+🚀 [Readback 1.2](https://cloudbase.day/notes/aaron/readback/1.2)
+- New: 2
+- Improved: 1
+- Fixed: 1
+
+Another quick update, some fixes too. Homepage will feature an "interesting" weather event somewhere on the globe. Checks for new events every 10 minutes or so.
+
+[![Dark-themed weather app showing real-time aviation observations from six stations across four countries, with a globe map highlighting Repulse Bay reporting blowing snow.](https://media.cloudbase.day/stream/3/2026/12/20261215-112246-0f4e92.webp)](https://media.cloudbase.day/stream/3/2026/12/20261215-112246-0f4e92.webp)
