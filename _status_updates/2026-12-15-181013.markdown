@@ -4,5 +4,8 @@ date: 2026-12-15 18:10:13 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b21c8d7b1f7a
+  - https://social.lol/@aaronaiken/117792847745035572
 ---
 Brain exploding, in a good way.
