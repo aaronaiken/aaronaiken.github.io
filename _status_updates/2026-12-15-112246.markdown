@@ -4,6 +4,8 @@ date: 2026-12-15 11:22:46 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117791245643709200
 ---
 🚀 [Readback 1.2](https://cloudbase.day/notes/aaron/readback/1.2)
 - New: 2
