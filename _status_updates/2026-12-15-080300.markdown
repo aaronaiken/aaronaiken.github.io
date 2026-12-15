@@ -4,5 +4,8 @@ date: 2026-12-15 08:03:00 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b213a86730ae
+  - https://social.lol/@aaronaiken/117790460052627234
 ---
 My goal is to take off from work starting this Friday, heading back "fully" on the January 4th...during that time I hope for a lot of great quality family time, and also more time than usual on the couch *reading*.
