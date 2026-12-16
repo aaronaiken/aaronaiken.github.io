@@ -4,5 +4,8 @@ date: 2026-12-16 11:22:00 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b22baaae39b4
+  - https://social.lol/@aaronaiken/117796904860591276
 ---
 *RPAProd Bot1* sent me an email congratulating me on my work anniversary, of which today is, 13 years and this past one may have been my best to date. Such a friendly bot. 
