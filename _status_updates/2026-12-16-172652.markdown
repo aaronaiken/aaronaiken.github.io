@@ -4,5 +4,8 @@ date: 2026-12-16 17:26:52 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b23102f11031
+  - https://social.lol/@aaronaiken/117798339608477811
 ---
 way exhausted today. can't shake it. and "mysterious" water under the washing machine...always something :-)
