@@ -12,6 +12,8 @@ published: true
 
 In production for the camp — behind a staff login, closed-source.
 
+**Now for other camps, too.** Abacus is offered to other short-run camps (theater, arts, sports, church VBS) at [abacus.camp](https://abacus.camp){:target="_blank" rel="noopener noreferrer"}, with the same core and add-ons built to fit each one.
+
 ---
 
 ## The Problem

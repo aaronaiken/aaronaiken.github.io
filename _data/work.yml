@@ -13,14 +13,15 @@ projects:
       meeting left open instead of inventing it.
     tags: [Flask, "ElevenLabs Scribe", Claude, ffmpeg, SQLite, "Traceable AI"]
 
-  - title: Mindsteward Abacus
+  - title: Abacus
     url: /work/abacus/
-    client: Mind Steward
+    client: Mind Steward, then other camps
     year: "2026"
     icon: /assets/img/abacus-icon.svg
     summary: >
-      The operational hub for a ~100-camper musical theater day camp — offline-first
-      check-in/out and movement tracking, plus parent + staff communications, a health
-      &amp; incident log, script-mailing logistics, and one-click reports, all on one
-      real-time roster with role-based access.
+      Operations software for camps that only exist a few weeks a year. Built live
+      at Mind Steward, a ~100-camper musical theater day camp: offline-first check-in,
+      roll call and pickup on one real-time roster, grown into the office's hub for
+      parent email, health logs and reports. Now offered to other camps at abacus.camp,
+      each with add-ons built to fit.
     tags: [Flask, Postgres, "Offline PWA", Resend, "Role-based access"]
