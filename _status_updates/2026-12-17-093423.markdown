@@ -4,5 +4,8 @@ date: 2026-12-17 09:34:23 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b23f2f1cb8b4
+  - https://social.lol/@aaronaiken/117802143997538486
 ---
 Rested 😌
