@@ -1,0 +1,8 @@
+---
+title: Status
+date: 2026-12-19 09:00:45 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Craving time for some creative writing. 
