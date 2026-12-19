@@ -4,5 +4,8 @@ date: 2026-12-19 09:00:45 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b268e0fd2541
+  - https://social.lol/@aaronaiken/117813336372208949
 ---
 Craving time for some creative writing. 
