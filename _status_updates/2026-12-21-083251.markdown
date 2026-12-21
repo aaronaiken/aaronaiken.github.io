@@ -4,6 +4,8 @@ date: 2026-12-21 08:32:51 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117824551443730201
 ---
 "sky hidden" 😬 🌨️
 
