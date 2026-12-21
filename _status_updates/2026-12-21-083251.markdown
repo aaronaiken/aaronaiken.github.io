@@ -1,0 +1,12 @@
+---
+title: Status
+date: 2026-12-21 08:32:51 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+"sky hidden" 😬 🌨️
+
+CYMH Mary's Harbour, NL - <https://readback.day/CYMH>
+
+[![Weather report display showing wind, visibility, snow conditions, temperature and altimeter readings on a dark screen against a purple background.](https://media.cloudbase.day/stream/3/2026/12/20261221-083251-83af5e.webp)](https://media.cloudbase.day/stream/3/2026/12/20261221-083251-83af5e.webp)
