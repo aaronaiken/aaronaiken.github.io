@@ -4,6 +4,9 @@ date: 2026-12-23 09:43:11 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b2bde03a2c7b
+  - https://social.lol/@aaronaiken/117836152592066406
 ---
 ☁︎ 46° **Grateful Log for Wednesday, December 23, 2026**
 1. A fantastic kick-off (starting last Saturday) to our Christmas week
