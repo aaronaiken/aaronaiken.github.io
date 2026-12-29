@@ -1,0 +1,22 @@
+---
+title: Status
+date: 2026-12-28 19:55:58 -0500
+layout: status_update
+author: aaron
+source: cloudbase
+---
+Felt super good. Going to rock this look for the week :-)
+
+Zwift: Volcano Climb
+
+- Distance: 16.6 mi
+- Time: 1:00:36
+- Avg speed: 16.5 mph
+- Climb: 682 ft
+- Avg power: 133 W
+- Avg HR: 142 bpm
+- Max HR: 163 bpm
+
+#ride
+
+[![Stylized illustration of a cyclist in sunglasses and a red shirt riding a colorful bike against a geometric red and blue background.](https://media.cloudbase.day/stream/3/2026/12/20261228-195558-b85cd0.webp)](https://media.cloudbase.day/stream/3/2026/12/20261228-195558-b85cd0.webp)
