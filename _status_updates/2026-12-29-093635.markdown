@@ -4,6 +4,9 @@ date: 2026-12-29 09:36:35 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://status.lol/aaronaiken/6b33c5759038a
+  - https://social.lol/@aaronaiken/117870100362708889
 ---
 ⛅︎ 41° **Grateful Log for Tuesday, December 29, 2026**
 1. Amazing sleep
