@@ -4,6 +4,8 @@ date: 2026-12-28 19:55:58 -0500
 layout: status_update
 author: aaron
 source: cloudbase
+syndication:
+  - https://social.lol/@aaronaiken/117866873794015671
 ---
 Felt super good. Going to rock this look for the week :-)
 
